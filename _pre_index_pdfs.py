@@ -18,8 +18,8 @@ def main():
   # Parse into dict
   pdf_list = [
     {
-      'title': f"<a href='{fpath}'>{fpath}</a>",
-      'url': fpath,
+      'filename': f"<a href='/{fpath}'>{os.path.basename(fpath)}</a>",
+      'url': f'/{fpath}',
       'date': extract_date_str(fpath)
     }
     for fpath in pdf_fpaths
