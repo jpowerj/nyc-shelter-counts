@@ -1,0 +1,5 @@
+project:
+  type: website
+  output-dir: docs
+  pre-render:
+    - _pre_index_pdfs.py

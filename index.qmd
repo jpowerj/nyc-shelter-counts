@@ -1,0 +1,19 @@
+---
+title: "NYC Shelter Counts: Daily PDF Reports"
+author: "Jeff Jacobs"
+listing:
+  sort-ui: true
+  filter-ui: true
+  type: table
+  fields: [title,date]
+  sort:
+    - "date desc"
+  contents:
+    - "pdf_index.yml"
+format:
+  html:
+    df-print: kable
+    link-external-newwindow: true
+    link-external-icon: true
+---
+
